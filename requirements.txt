@@ -1,0 +1,11 @@
+
+
+numpy>=2.0,<3.0
+opencv-python-headless>=4.10.0     # cv2.dnn untuk inferensi ONNX; headless = tanpa dependensi GUI
+rasterio>=1.4.0                    # baca GeoTIFF + affine transform (kompatibel numpy 2.x)
+geopandas>=1.0.0                   # GeoDataFrame + tulis shapefile/gpkg
+shapely>=2.0.0                     # geometri titik
+pyproj>=3.6.0                      # transformasi CRS (UTM -> WGS84 untuk CSV)
+pyogrio>=0.9.0                     # backend penulisan vektor geopandas
+tqdm>=4.66.0                       # progress bar
+PyYAML>=6.0                        # hanya dipakai bila memakai --data-yaml

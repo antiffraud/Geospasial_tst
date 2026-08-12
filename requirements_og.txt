@@ -1,0 +1,13 @@
+# Dependensi TAMBAHAN yang hanya dibutuhkan oleh script.py (versi lama).
+# detect_sawit.py TIDAK memerlukan paket-paket ini.
+#
+# Instalasi (setelah requirements.txt):
+#   source venv/bin/activate
+#   pip install -r requirements-script-lama.txt
+
+-r requirements.txt
+
+rtree>=1.3.0        # spatial index untuk filter_overlap()
+tifffile>=2024.1.0  # tiff.imread() saat tiling
+Pillow>=10.0.0      # Image.crop() saat tiling
+PyYAML>=6.0         # baca model/data.yaml
